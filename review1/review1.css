@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+
+:root {
+    --green: #00543C;
+    --dark-green: #003628;
+    --cream: #f5f1ea;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url("../images/bg-texture.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    width: 75%;
+    margin: 50px auto;
+    background: var(--cream);
+    padding: 40px;
+    border-radius: 25px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 24px;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* TOP SECTION */
+.top-section {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.left {
+    width: 50%;
+}
+
+.right {
+    width: 50%;
+}
+
+.right img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* TITLE */
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* BUTTONS */
+.action-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.action-buttons a {
+    text-decoration: none;
+    padding: 10px 18px;
+    background: var(--dark-green);
+    color: white;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.action-buttons a:hover {
+    background: var(--green);
+}
+
+/* MENU SECTION (FIXED LAYOUT) */
+.menu {
+    display: flex;
+    justify-content: center;   /* centers content */
+    gap: 30px;                 /* EVEN spacing */
+    margin: 40px 0;
+}
+
+.menu-card {
+    width: 220px;              /* FIXES stretching */
+    text-align: center;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.menu-card img:hover {
+    transform: scale(1.05);
+}
+
+.menu-card p {
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.menu-card span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* PROS & CONS */
+.pros-cons {
+    display: flex;
+    gap: 30px;
+}
+
+.box {
+    width: 50%;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: var(--green);
+    font-weight: 500;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin: 30px 0;
+    color: #333;
+}

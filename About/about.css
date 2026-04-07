@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+
+:root {
+    --green: #00543C;
+    --dark-green: #003628;
+    --cream: #f5f1ea;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url("../images/bg-texture.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* MAIN */
+.main-container {
+    width: 75%;
+    margin: 50px auto;
+    background: var(--cream);
+    padding: 40px;
+    border-radius: 25px;
+}
+
+/* NAV */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 24px;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* IMAGE */
+.about-image {
+    width: 30%;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.about-text {
+    width: 60%;
+}
+
+.about-text h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+/* TAG */
+.tag {
+    display: inline-block;
+    background: var(--dark-green);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* PARAGRAPHS */
+.about-text p {
+    margin-bottom: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin: 30px 0;
+}

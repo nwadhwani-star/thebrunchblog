@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+
+:root {
+    --green: #00543C;
+    --cream: #f5f1ea;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url("../images/bg-texture.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 40px 0;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    background-color: var(--cream);
+    max-width: 1100px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* NAV */
+.navbar {
+    width: 85%;
+    margin: 25px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+}
+
+/* HERO */
+.hero {
+    width: 85%;
+    height: 420px;
+    margin: auto;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 54, 40, 0.55);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+}
+
+.hero-btn {
+    padding: 10px 25px;
+    background: white;
+    color: var(--green);
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* ABOUT */
+.about-section {
+    width: 85%;
+    margin: 80px auto;
+}
+
+.about-container {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+.about-image img {
+    max-width: 275px;
+    border-radius: 25px;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+}
+
+.about-text p {
+    margin: 10px 0;
+    color: #444;
+}
+
+/* 🔥 TOP PICKS (FIXED PERFECTLY) */
+.top-picks-section {
+    background-color:#003F2F;
+    width: 85%;
+    margin: 80px auto;
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.top-picks-section h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+}
+
+/* ✅ THIS MAKES THEM ONE LINE */
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: nowrap;
+}
+
+/* CARD */
+.card {
+    width: 32%;
+    background: var(--cream);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.card h3 {
+    padding: 15px;
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+}
+
+/* FOOTER */
+.footer {
+    margin: 40px auto;
+    text-align: center;
+    color: var(--green);
+}
+
+/* FIX THE LINK WRAPPER */
+.card-link {
+    text-decoration: none;
+    flex: 1; /* 🔥 THIS IS THE FIX */
+}
+
+/* FIX THE CARD */
+.card {
+    width: 100%; /* 🔥 IMPORTANT */
+    background: var(--cream);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
