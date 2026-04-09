@@ -16,169 +16,192 @@
 /* BODY */
 body {
     font-family: 'Montserrat', sans-serif;
-    background-image: url("../images/bg-texture.jpg");
+}
+
+/* BLUR BACKGROUND (SAME AS HOMEPAGE) */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("../images/usf-bg.jpg");
     background-size: cover;
-    background-attachment: fixed;
+    background-position: center;
+    filter: blur(4px);
+    transform: scale(1.1);
+    opacity: 0.8;
+    z-index: -1;
 }
 
 /* MAIN CONTAINER */
 .main-container {
-    width: 75%;
-    margin: 50px auto;
-    background: var(--cream);
-    padding: 40px;
+    width: 70%;
+    max-width: 1100px;
+    margin: 60px auto;
+
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(25px);
+
+    padding: 50px;
     border-radius: 25px;
 }
 
-/* NAVBAR */
+/* NAV */
 .navbar {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
 .logo {
     font-family: 'Playfair Display', serif;
     color: var(--green);
-    font-size: 24px;
+    font-size: 26px;
 }
 
 .nav-links a {
     margin-left: 20px;
     text-decoration: none;
     color: #333;
-    font-weight: 500;
 }
 
-/* TOP SECTION */
-.top-section {
-    display: flex;
-    gap: 40px;
-    align-items: center;
+/* HERO SECTION */
+.hero {
+    position: relative;
     margin-bottom: 40px;
 }
 
-.left {
-    width: 50%;
-}
-
-.right {
-    width: 50%;
-}
-
-.right img {
+.hero-img {
     width: 100%;
+    height: 350px;
+    object-fit: cover;
     border-radius: 20px;
 }
 
-/* TITLE */
-h1 {
-    font-family: 'Playfair Display', serif;
-    color: var(--green);
-    margin-bottom: 15px;
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.2));
+    border-radius: 20px;
 }
 
-/* TEXT */
-p {
-    margin-bottom: 10px;
+.hero-content {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+}
+
+.hero-content p {
+    font-size: 16px;
+}
+
+/* TEXT CONTENT */
+.review-content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;   /* LEFT ALIGN */
+}
+.review-content p {
+    font-size: 15.5px;
+    color: #444;
+}
+.review-content p strong {
+    color: var(--green);
+}
+.review-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);   /* THIS MAKES IT GREEN */
+    font-size: 28px;
+    margin-bottom: 18px;
+    text-align: left;      /* ALSO LEFT */
+}
+.review-content p {
+    margin-bottom: 12px;
     line-height: 1.6;
     color: #444;
 }
 
 /* BUTTONS */
 .action-buttons {
-    margin-top: 15px;
+    margin: 25px 0 45px;
     display: flex;
     gap: 15px;
+    justify-content: center;   /* ADD THIS */
 }
 
 .action-buttons a {
-    text-decoration: none;
     padding: 10px 18px;
     background: var(--dark-green);
     color: white;
     border-radius: 25px;
-    font-size: 14px;
-    transition: 0.3s;
+    text-decoration: none;
 }
 
-.action-buttons a:hover {
-    background: var(--green);
-}
-
-/* MENU SECTION (FIXED LAYOUT) */
+/* MENU IMAGES */
 .menu {
     display: flex;
-    justify-content: center;   /* centers content */
-    gap: 30px;                 /* EVEN spacing */
+    justify-content: center;
+    gap: 40px;
     margin: 40px 0;
 }
 
 .menu-card {
-    width: 220px;              /* FIXES stretching */
+    width: 220px;
     text-align: center;
 }
 
 .menu-card img {
     width: 100%;
-    height: 150px;
+    height: 180px;
     object-fit: cover;
     border-radius: 15px;
-    transition: transform 0.3s ease;
-}
-
-.menu-card img:hover {
-    transform: scale(1.05);
 }
 
 .menu-card p {
-    margin-top: 10px;
-    font-weight: 500;
-}
-
-.menu-card span {
-    font-size: 14px;
-    color: #666;
+    margin-top: 8px;
 }
 
 /* PROS & CONS */
 .pros-cons {
     display: flex;
     gap: 30px;
+    margin-top: 30px;
 }
 
 .box {
     width: 50%;
-    border: 1px solid #ddd;
-    padding: 20px;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
     border-radius: 15px;
+    padding: 20px;
 }
 
-h3 {
+.box h3 {
     color: var(--green);
     margin-bottom: 10px;
 }
 
-ul {
-    padding-left: 18px;
-}
-
-li {
-    margin-bottom: 6px;
+.box ul {
+    padding-left: 20px;
 }
 
 /* BACK BUTTON */
 .back-btn {
     display: block;
     margin-top: 30px;
-    text-decoration: none;
     color: var(--green);
-    font-weight: 500;
+    text-decoration: none;
 }
 
 /* FOOTER */
 footer {
     text-align: center;
-    margin: 30px 0;
+    margin-top: 40px;
     color: #333;
 }
