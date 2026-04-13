@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap');
 
 :root {
-    --green: #00543C;
-    --dark-green: #003628;
+    --green: #154734;
+    --dark-green: #0d3020;
     --cream: #f5f1ea;
     --brown: #3a2b25;
 }
@@ -17,7 +17,7 @@
 /* BODY */
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: var(--cream);
+    background: #154734;
 }
 
 /* BLURRED BACKGROUND */
@@ -28,9 +28,9 @@ body::before {
     background: url("../images/usf-bg.jpg");
     background-size: cover;
     background-position: center;
-    filter: blur(4px);
+    filter: blur(2px) brightness(0.6);
     transform: scale(1.1);
-    opacity: 0.8;
+    opacity: 1;
     z-index: -1;
 }
 
@@ -40,10 +40,9 @@ body::before {
     margin: 50px auto;
     padding: 30px;
     border-radius: 25px;
-
-    background: rgba(255,255,255,0.75);
+    background: rgba(250, 247, 242, 0.88);
+    border-top: 20px solid #154734;
     backdrop-filter: blur(15px);
-
     box-shadow: 0 20px 50px rgba(0,0,0,0.2);
 }
 
@@ -57,25 +56,28 @@ body::before {
 
 .logo {
     font-family: 'Playfair Display', serif;
-    font-size: 26px;
-    color: var(--green);
+    color: #154734;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 22px;
 }
 
 .nav-links {
     display: flex;
-    gap: 20px;
+    gap: 30px;
 }
 
 .nav-links a {
     text-decoration: none;
-    color: #333;
-    font-weight: 500;
+    color: #154734;
+    font-weight: 600;
+    font-size: 16px;
 }
 
 /* HERO */
 .hero {
     position: relative;
-    height: 350px;
+    height: 420px;
     border-radius: 25px;
     overflow: hidden;
     margin-bottom: 50px;
@@ -85,9 +87,7 @@ body::before {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    .hero-img {
-    filter: brightness(0.8) contrast(1.05);
-}
+    object-position: center 60%;
 }
 
 /* OVERLAY */
@@ -96,8 +96,8 @@ body::before {
     inset: 0;
     background: linear-gradient(
         to top,
-        rgba(0,0,0,0.65),
-        rgba(0,0,0,0.2)
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.15)
     );
     border-radius: 20px;
 }
@@ -110,14 +110,12 @@ body::before {
 
 .hero-content h1 {
     color: white;
-     text-shadow: 0 4px 10px rgba(0,0,0,0.4);
-
+    text-shadow: 0 4px 10px rgba(0,0,0,0.4);
 }
 
 .hero-content p {
     color: white;
-     text-shadow: 0 2px 6px rgba(0,0,0,0.4);
-
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
 
 /* ABOUT SECTION */
@@ -133,12 +131,14 @@ body::before {
 
 .about-text h2 {
     font-family: 'Playfair Display', serif;
-    color: var(--brown);
+    color: #154734;
     margin-bottom: 15px;
+    border-left: 4px solid #154734;
+    padding-left: 20px;
 }
 
 .about-text p {
-    color: #444;
+    color: #2a2a2a;
     line-height: 1.7;
     margin-bottom: 12px;
 }
@@ -146,13 +146,16 @@ body::before {
 /* TOP PICKS */
 .top-picks-section {
     margin-top: 40px;
+    padding-left: 95px;
 }
 
 .top-picks-section h2 {
-    text-align: center;
     font-family: 'Playfair Display', serif;
+    color: #154734;
+    border-left: 4px solid #154734;
+    padding-left: 12px;
+    text-align: left;
     margin-bottom: 30px;
-    color: var(--brown);
 }
 
 /* CARD CONTAINER */
@@ -160,6 +163,8 @@ body::before {
     display: flex;
     gap: 25px;
     justify-content: center;
+    padding-left: 0;
+   
 }
 
 /* REMOVE LINK STYLE */
@@ -173,28 +178,32 @@ body::before {
     background: white;
     border-radius: 20px;
     overflow: hidden;
-
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    box-shadow: 0 12px 30px rgba(21, 71, 52, 0.3);
     transition: all 0.3s ease;
+     border-top: 10px solid #154734;
+    
 }
 
 .card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(21, 71, 52, 0.4);
 }
 
 /* CARD IMAGE */
 .card img {
     width: 100%;
-    height: 160px;
+    height: 190px;
     object-fit: cover;
 }
 
 /* CARD TITLE */
 .card h3 {
-    text-align: center;
-    padding: 12px;
     font-family: 'Playfair Display', serif;
-    color: var(--brown);
+    background-color: #154734;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    border-radius: 0 0 20px 20px;
 }
 
 /* FOOTER */
